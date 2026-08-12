@@ -1,0 +1,151 @@
+﻿@model VendorInvoiceApi.Models.Invoice
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Edit Invoice</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+          rel="stylesheet" />
+</head>
+
+<body class="bg-light">
+
+    <div class="container mt-5">
+
+        <div class="row justify-content-center">
+
+            <div class="col-md-7">
+
+                <div class="card shadow-sm">
+
+                    <div class="card-header bg-primary text-white">
+                        <h4 class="mb-0">Edit Invoice</h4>
+                    </div>
+
+                    <div class="card-body">
+
+                        <form asp-action="Edit"
+                              asp-controller="InvoiceWebControllerMVC"
+                              method="post">
+
+                            @Html.AntiForgeryToken()
+
+                            <input type="hidden"
+                                   name="id"
+                                   value="@Model.Id" />
+
+                            <!-- Vendor ID -->
+                            <div class="mb-3">
+
+                                <label class="form-label">
+                                    Vendor ID
+                                </label>
+
+                                <input type="number"
+                                       name="VendorId"
+                                       class="form-control"
+                                       value="@Model.VendorId"
+                                       required />
+
+                                @Html.ValidationMessage(
+                                "VendorId",
+                                                                "",
+                                                                new { @class = "text-danger" })
+
+                            </div>
+
+                            <!-- Invoice Number -->
+                            <div class="mb-3">
+
+                                <label class="form-label">
+                                    Invoice Number
+                                </label>
+
+                                <input type="text"
+                                       name="InvoiceNumber"
+                                       class="form-control"
+                                       value="@Model.InvoiceNumber"
+                                       required />
+
+                                @Html.ValidationMessage(
+                                                                "InvoiceNumber",
+                                                                "",
+                                                                new { @class = "text-danger" })
+
+                            </div>
+
+                            <!-- Invoice Date -->
+                            <div class="mb-3">
+
+                                <label class="form-label">
+                                    Invoice Date
+                                </label>
+
+                                <input type="date"
+                                       name="InvoiceDate"
+                                       class="form-control"
+                                       value="@Model.InvoiceDate.ToString("yyyy-MM-dd")"
+                                       required />
+
+                                @Html.ValidationMessage(
+                                                                "InvoiceDate",
+                                                                "",
+                                                                new { @class = "text-danger" })
+
+                            </div>
+
+                            <!-- Amount -->
+                            <div class="mb-3">
+
+                                <label class="form-label">
+                                    Amount
+                                </label>
+
+                                <input type="number"
+                                       name="Amount"
+                                       class="form-control"
+                                       value="@Model.Amount"
+                                       min="0.01"
+                                       step="0.01"
+                                       required />
+
+                                @Html.ValidationMessage(
+                                                                "Amount",
+                                                                "",
+                                                                new { @class = "text-danger" })
+
+                            </div>
+
+                            <!-- Buttons -->
+                            <div class="d-flex gap-2">
+
+                                <button type="submit"
+                                        class="btn btn-primary">
+                                    Update Invoice
+                                </button>
+
+                                <a href="/InvoiceWebControllerMVC"
+                                   class="btn btn-secondary">
+                                    Cancel
+                                </a>
+
+                            </div>
+
+                        </form>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+</html>

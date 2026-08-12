@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36908.2 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "VendorInvoiceApi", "VendorInvoiceApi.csproj", "{CE300D2E-6227-4DD6-AA5B-D75F3DA45BDF}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{CE300D2E-6227-4DD6-AA5B-D75F3DA45BDF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CE300D2E-6227-4DD6-AA5B-D75F3DA45BDF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CE300D2E-6227-4DD6-AA5B-D75F3DA45BDF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CE300D2E-6227-4DD6-AA5B-D75F3DA45BDF}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {48E1D957-1702-4B84-8603-15D938CA1064}
+	EndGlobalSection
+EndGlobal
